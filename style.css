@@ -1,0 +1,127 @@
+/* Кольори й шрифти описані в design.md */
+:root {
+  --green: #1F3B2D;
+  --green-hover: #2F5743;
+  --green-pale: #EEF2EF;
+  --text: #1B211D;
+  --gold: #B8923F;
+  --gold-dark: #7A5C17;
+  --gold-light: #EBD395;
+  --line: #C9CFCA;
+  --field-line: #7D877F;
+  --font-heading: 'Tenor Sans', sans-serif;
+  --font-text: Manrope, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #fff; color: var(--text); font: 17px/1.6 var(--font-text); overflow-wrap: break-word; }
+img { display: block; object-fit: cover; }
+p { margin: 0; }
+a { color: var(--green); }
+a:hover { color: var(--gold-dark); }
+:is(a, button, input, select, textarea):focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.container { max-width: 1280px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
+.section { padding-top: 104px; padding-bottom: 104px; }
+
+h1, h2, .logo, .step-number { font-family: var(--font-heading); font-weight: 400; line-height: 1.2; color: var(--green); }
+h1 { margin: 0; font-size: clamp(40px, 5vw, 68px); line-height: 1.12; text-wrap: balance; }
+h2 { margin: 0 0 40px; font-size: 44px; }
+h3 { margin: 12px 0 8px; font-size: 20px; font-weight: 600; }
+
+.button { display: inline-block; padding: 15px 32px; border: 0; border-radius: 4px; background: var(--green); color: #fff; font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--green-hover); color: #fff; }
+
+/* Шапка */
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; padding-top: 24px; padding-bottom: 24px; }
+.logo { font-size: 30px; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 32px; }
+.nav a { padding: 10px 0; text-decoration: none; }
+.menu-button { display: none; }
+
+/* Перший екран */
+.hero { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px 80px; padding-top: 24px; }
+.hero-text { flex: 1 1 480px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; }
+.hero-text p { max-width: 460px; font-size: 19px; }
+.hero img { flex: 0 1 520px; min-width: 0; width: 100%; height: 620px; object-position: 50% 100%; }
+
+/* Торти */
+.cakes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 28px; }
+.cakes img { width: 100%; aspect-ratio: 1 / 1; }
+.cakes h3 { margin-top: 20px; line-height: 1.35; }
+
+/* Дві колонки: ціни та замовлення */
+.columns { display: flex; flex-wrap: wrap; gap: 48px 96px; padding-top: 96px; padding-bottom: 96px; }
+
+/* Начинки й ціни */
+.prices { background: var(--green); color: #fff; }
+.prices h2 { margin-bottom: 28px; color: #fff; }
+.prices-info { flex: 1 1 340px; }
+.rules { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 12px; }
+.price-list { flex: 1.4 1 420px; margin: 0; padding: 0; list-style: none; font-size: 21px; }
+.price-list li { display: flex; justify-content: space-between; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--gold); }
+.price-list li:last-child { border-bottom: 0; }
+.price { white-space: nowrap; color: var(--gold-light); }
+
+/* Як замовити */
+.steps { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px; }
+.step-number { font-size: 40px; color: var(--gold-dark); }
+
+/* Форма */
+.order { background: var(--green-pale); }
+.order h2 { margin-bottom: 20px; }
+.order-info { flex: 1 1 300px; }
+.order-info p { max-width: 380px; }
+.order-main { flex: 2 1 480px; min-width: 0; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.wide { grid-column: 1 / -1; }
+label { display: block; margin-bottom: 6px; font-weight: 500; }
+input, select, textarea { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid var(--field-line); border-radius: 4px; background: #fff; color: var(--text); font: inherit; }
+.urgent { display: flex; align-items: center; gap: 12px; min-height: 44px; margin: 0; font-weight: 400; }
+.urgent input { flex: none; width: 22px; height: 22px; min-height: 0; margin: 0; padding: 0; accent-color: var(--green); }
+form .button { padding: 15px 40px; }
+.thanks { padding: 48px; border-radius: 4px; background: #fff; }
+.thanks p { margin-bottom: 24px; font-family: var(--font-heading); font-size: 30px; line-height: 1.35; color: var(--green); }
+.thanks .button { padding: 14px 28px; }
+
+/* Контакти й підвал */
+#contacts { padding-top: 96px; padding-bottom: 96px; }
+#contacts h2 { margin-bottom: 36px; }
+.contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px; }
+.contacts h3 { margin: 0 0 6px; }
+.footer { border-top: 1px solid var(--line); font-size: 15px; }
+.footer p { padding-top: 28px; padding-bottom: 28px; }
+
+/* Телефон */
+@media (max-width: 640px) {
+  body { line-height: 1.55; }
+  .container { padding-left: 20px; padding-right: 20px; }
+  .section, #contacts { padding-top: 64px; padding-bottom: 64px; }
+  h1 { font-size: 38px; line-height: 1.14; text-wrap: wrap; }
+  h2, #contacts h2 { margin-bottom: 28px; font-size: 34px; }
+  .button, form .button, .thanks .button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 58px; padding: 14px 20px; font-size: 18px; }
+
+  .header { gap: 0; padding-top: 10px; padding-bottom: 10px; }
+  .logo { font-size: 26px; }
+  .menu-button { display: block; min-height: 48px; padding: 0 18px; border: 1px solid var(--green); border-radius: 4px; background: #fff; color: var(--green); font: inherit; font-weight: 600; cursor: pointer; }
+  .nav { display: none; width: 100%; margin-top: 10px; }
+  .nav.open { display: block; }
+  .nav a { display: flex; align-items: center; min-height: 52px; padding: 0; border-top: 1px solid var(--line); font-size: 18px; }
+
+  .hero { display: block; padding-top: 20px; }
+  .hero-text { display: block; }
+  .hero-text p { max-width: none; margin: 16px 0 24px; font-size: 17px; }
+  .hero img { height: 380px; margin-top: 28px; object-position: 50% 78%; }
+
+  .cakes, .steps, .contacts, form { grid-template-columns: minmax(0, 1fr); }
+  .cakes { gap: 40px; }
+  .steps { gap: 32px; }
+  .contacts { gap: 24px; }
+  .columns { flex-direction: column; flex-wrap: nowrap; gap: 32px; padding-top: 64px; padding-bottom: 64px; }
+  .columns > * { flex: none; width: 100%; }
+  .price-list { font-size: 18px; }
+  .price-list li { gap: 16px; padding: 18px 0; }
+  .thanks { padding: 28px 20px; }
+  .footer p { padding-top: 24px; padding-bottom: 24px; }
+}

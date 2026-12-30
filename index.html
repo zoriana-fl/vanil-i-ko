@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ваніль і Ко: торти на замовлення</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Tenor+Sans&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header container">
+  <div class="logo">Ваніль і Ко</div>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+  <nav class="nav" id="menu" aria-label="Меню сторінки">
+    <a href="#cakes">Торти</a>
+    <a href="#prices">Начинки й ціни</a>
+    <a href="#how">Як замовити</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero container">
+  <div class="hero-text">
+    <h1>Торти для ваших особливих дат</h1>
+    <p>Печемо торти на замовлення до ювілеїв, річниць та інших дорослих свят. Самовивіз у Львові.</p>
+    <a class="button" href="#order">Замовити торт</a>
+  </div>
+  <img src="images/hero.jpg" alt="Чотири святкові торти на столі, у центрі двоярусний біло-ліловий торт із лохиною">
+</section>
+
+<section class="section container" id="cakes">
+  <h2>Наші торти</h2>
+  <div class="cakes">
+    <article>
+      <img src="images/medovyk.jpg" style="object-position: 50% 68%" alt="Торт із медовими коржами й білим кремом, прикрашений абрикосами, лохиною та розмарином">
+      <h3>Медовик «Класика»</h3>
+      <p>Медові коржі та сметанний крем, зверху абрикоси й лохина. Для родинного свята.</p>
+    </article>
+    <article>
+      <img src="images/vyshnia.jpg" style="object-position: 50% 58%" alt="Шоколадний торт із білим кремом, вишнями та шоколадними патьоками">
+      <h3>«Вишня в шоколаді»</h3>
+      <p>Шоколадний бісквіт із вишнею. Насичений смак, стриманий декор.</p>
+    </article>
+    <article>
+      <img src="images/malyna.jpg" style="object-position: 50% 48%" alt="Торт із білим кремом, прикрашений малиною та дрібними білими квітами">
+      <h3>«Біла малина»</h3>
+      <p>Ніжний бісквіт, малина й тонкий шар білого крему. Для річниці</p>
+    </article>
+    <article>
+      <img src="images/fistashka.jpg" style="object-position: 50% 100%" alt="Фісташковий торт із дзеркальною глазур'ю та полуницею">
+      <h3>«Фісташковий сад»</h3>
+      <p>Фісташковий крем і полуниця. Для ювілею.</p>
+    </article>
+  </div>
+</section>
+
+<section class="prices" id="prices">
+  <div class="columns container">
+    <div class="prices-info">
+      <h2>Начинки й ціни</h2>
+      <ul class="rules">
+        <li>Мінімальна вага торта: 1,5 кг.</li>
+        <li>Простий декор входить у ціну, складний рахуємо окремо.</li>
+        <li>Замовляйте щонайменше за 5 днів.</li>
+        <li>Термінові замовлення розглядаємо окремо, вони коштують дорожче.</li>
+      </ul>
+    </div>
+    <ul class="price-list" aria-label="Ціни за кілограм">
+      <li><span>Медовик зі сметанним кремом</span><span class="price">650 грн/кг</span></li>
+      <li><span>Шоколад і вишня</span><span class="price">750 грн/кг</span></li>
+      <li><span>Ваніль і малина</span><span class="price">750 грн/кг</span></li>
+      <li><span>Фісташка й полуниця</span><span class="price">900 грн/кг</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section container" id="how">
+  <h2>Як замовити</h2>
+  <ol class="steps">
+    <li><div class="step-number">1</div><h3>Заповніть форму</h3><p>Вкажіть дату, вагу й начинку та опишіть, яким бачите торт.</p></li>
+    <li><div class="step-number">2</div><h3>Уточнимо деталі</h3><p>Напишемо вам в Instagram і узгодимо декор та ціну.</p></li>
+    <li><div class="step-number">3</div><h3>Заберіть торт</h3><p>Самовивіз у Львові в узгоджений день. Доставки немає.</p></li>
+  </ol>
+</section>
+
+<section class="order" id="order">
+  <div class="columns container">
+    <div class="order-info">
+      <h2>Замовити торт</h2>
+      <p>Розкажіть про свято й торт. Поля із зірочкою обов'язкові.</p>
+    </div>
+    <div class="order-main">
+      <div role="status">
+        <div class="thanks" hidden>
+          <p>Дякуємо! Ми напишемо вам в Instagram</p>
+          <button class="button" type="button" id="again">Заповнити ще раз</button>
+        </div>
+      </div>
+      <form id="order-form">
+        <div><label for="f-name">Ім'я *</label><input id="f-name" type="text" autocomplete="name" required></div>
+        <div><label for="f-insta">Нік в Instagram *</label><input id="f-insta" type="text" placeholder="@" required></div>
+        <div><label for="f-date">Дата свята *</label><input id="f-date" type="date" required></div>
+        <div><label for="f-kg">Вага, кг (від 1,5) *</label><input id="f-kg" type="number" min="1.5" step="0.5" required></div>
+        <div class="wide"><label for="f-taste">Начинка *</label>
+          <select id="f-taste" required>
+            <option value="">Оберіть начинку</option>
+            <option>Медовик зі сметанним кремом</option>
+            <option>Шоколад і вишня</option>
+            <option>Ваніль і малина</option>
+            <option>Фісташка й полуниця</option>
+          </select></div>
+        <div class="wide"><label for="f-design">Опис дизайну *</label><textarea id="f-design" rows="4" required></textarea></div>
+        <div><label for="f-text">Напис на торті</label><input id="f-text" type="text"></div>
+        <div><label for="f-allergy">Алергії</label><input id="f-allergy" type="text"></div>
+        <div class="wide"><label for="f-photo">Фото для натхнення</label><input id="f-photo" type="file" accept="image/*"></div>
+        <label class="wide urgent"><input type="checkbox"><span>Термінове замовлення (менше ніж 5 днів, коштує дорожче)</span></label>
+        <div class="wide"><button class="button" type="submit">Надіслати</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="contacts">
+  <h2>Контакти</h2>
+  <div class="contacts">
+    <div><h3>Instagram</h3><p>@vanil_i_ko_example</p></div>
+    <div><h3>Самовивіз</h3><p>Львів, [адреса]</p></div>
+    <div><h3>Години видачі</h3><p>[дні та години]</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="container">Навчальний проєкт. Назва, торти, ціни й контакти вигадані, фото стокові. Форма нічого не надсилає.</p>
+</footer>
+
+</body>
+</html>

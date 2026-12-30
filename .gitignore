@@ -1,0 +1,18 @@
+# Паролі та ключі
+.env
+.env.*
+*.key
+*.pem
+
+# Особисті налаштування Claude
+.claude/settings.local.json
+
+# Службові файли Windows і Mac
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Архіви й тимчасові файли
+*.zip
+*.tmp
+*.log
