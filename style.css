@@ -94,7 +94,8 @@ form .button { padding: 15px 40px; }
 .contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px; }
 .contacts h3 { margin: 0 0 6px; }
 .footer { border-top: 1px solid var(--line); font-size: 15px; }
-.footer p { padding-top: 28px; padding-bottom: 28px; }
+.footer { padding: 28px 0; }
+.footer p + p { margin-top: 6px; }
 
 /* Телефон */
 @media (max-width: 640px) {
@@ -126,5 +127,5 @@ form .button { padding: 15px 40px; }
   .price-list { font-size: 18px; }
   .price-list li { gap: 16px; padding: 18px 0; }
   .thanks { padding: 28px 20px; }
-  .footer p { padding-top: 24px; padding-bottom: 24px; }
+  .footer { padding: 24px 0; }
 }
