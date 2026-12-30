@@ -39,8 +39,9 @@ h3 { margin: 12px 0 8px; font-size: 20px; font-weight: 600; }
 /* Шапка */
 .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; padding-top: 24px; padding-bottom: 24px; }
 .logo { font-size: 30px; }
-.nav { display: flex; flex-wrap: wrap; gap: 4px 32px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; }
 .nav a { padding: 10px 0; text-decoration: none; }
+.nav .button { padding: 11px 24px; }
 .menu-button { display: none; }
 
 /* Перший екран */
@@ -62,9 +63,12 @@ h3 { margin: 12px 0 8px; font-size: 20px; font-weight: 600; }
 .prices h2 { margin-bottom: 28px; color: #fff; }
 .prices-info { flex: 1 1 340px; }
 .rules { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 12px; }
-.price-list { flex: 1.4 1 420px; margin: 0; padding: 0; list-style: none; font-size: 21px; }
+.price-side { flex: 1.4 1 420px; }
+.price-list { margin: 0; padding: 0; list-style: none; font-size: 21px; }
 .price-list li { display: flex; justify-content: space-between; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--gold); }
 .price-list li:last-child { border-bottom: 0; }
+.prices .button { margin-top: 28px; background: #fff; color: var(--green); }
+.prices .button:hover { background: var(--green-pale); }
 .price { white-space: nowrap; color: var(--gold-light); }
 
 /* Як замовити */
@@ -112,6 +116,7 @@ form .button { padding: 15px 40px; }
   .nav { display: none; width: 100%; margin-top: 10px; }
   .nav.open { display: block; }
   .nav a { display: flex; align-items: center; min-height: 52px; padding: 0; border-top: 1px solid var(--line); font-size: 18px; }
+  .nav .button { min-height: 58px; margin: 8px 0 10px; border-top: 0; }
 
   .hero { display: block; padding-top: 20px; }
   .hero-text { display: block; }
